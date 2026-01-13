@@ -1,0 +1,8 @@
+{
+  "name": "Pongal Fest Jakkampatti 2026",
+  "description": "A dynamic festival management application for Pongal Fest 2026 featuring live scores, game registrations, and admin dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
